@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Jasper Rey A. Yaun, a third-year BSIT student at Caraga State University."
+    />
+    <title>Jasper Rey Yaun | IT Student Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="logo" href="#home">JY<span>.</span></a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Jasper Rey Yaun.</span></h1>
+            <h2>3rd Year BSIT Student</h2>
+            <p class="hero-description">
+              A student at Caraga State University, passionate about technology,
+              web development, and creating solutions through code.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects"
+                >Explore My Work</a
+              >
+              <a class="button button-outline" href="#contact">Get in Touch</a>
+            </div>
+          </div>
+          <div class="hero-photo-wrap">
+            <div class="photo-ring">
+              <img
+                src="images/profile.jpeg"
+                alt="Temporary sample profile avatar for Jasper Rey Yaun"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+          </div>
+          <div class="about-grid">
+            <div class="panel about-text">
+              <p>
+                I am a third-year Bachelor of Science in Information Technology
+                student at Caraga State University. I enjoy learning about
+                technology, improving my programming skills, and working with
+                others to build useful projects. I am adaptable, hardworking,
+                and responsible, and I value collaboration and learning from
+                people with different skills and experiences. Outside academics,
+                I enjoy reading fiction books, watching movies and series,
+                listening to music, traveling, going to the beach, swimming, and
+                spending time with friends and family.
+              </p>
+            </div>
+            <div class="panel education">
+              <h3>Education</h3>
+              <div class="timeline-item">
+                <span class="timeline-date">2024 – Present</span>
+                <h4>Caraga State University</h4>
+                <p>BS Information Technology · 3rd Year</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-date">2022 – 2024</span>
+                <h4>Agusan National High School</h4>
+                <p>Senior High School</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-date">2017 – 2022</span>
+                <h4>Agusan National High School</h4>
+                <p>Junior High School</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-date">2011 – 2017</span>
+                <h4>Pedro-Victorina Calo Elementary School</h4>
+                <p>Elementary School</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">WHAT I'M LEARNING</p>
+            <h2>Skills & <span>Tools</span></h2>
+            <p class="section-intro">
+              I am continuously developing these skills through coursework,
+              practice, and projects.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <article class="panel skill-card">
+              <h3>Programming</h3>
+              <div class="tags">
+                <span>C</span><span>Java</span><span>JavaScript</span>
+              </div>
+            </article>
+            <article class="panel skill-card">
+              <h3>Web Development</h3>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </article>
+            <article class="panel skill-card">
+              <h3>Database</h3>
+              <div class="tags">
+                <span>PostgreSQL</span><span>Supabase</span>
+              </div>
+            </article>
+            <article class="panel skill-card">
+              <h3>Tools & Deployment</h3>
+              <div class="tags">
+                <span>Git</span><span>GitHub</span><span>VS Code</span
+                ><span>Vercel</span>
+              </div>
+            </article>
+          </div>
+          <div class="strengths">
+            <h3>Personal Strengths</h3>
+            <p>
+              Adaptable and willing to learn · Hardworking and responsible ·
+              Team player · Collaborative
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">SOME THINGS I'VE WORKED ON</p>
+            <h2>Featured <span>Projects</span></h2>
+          </div>
+          <div class="projects-grid">
+            <article class="panel project-card">
+              <div class="project-number">01 / IMPLEMENTED PROJECT</div>
+              <h3>Barangay Management System</h3>
+              <p>
+                A web-based system designed to support barangay incident or
+                blotter reporting and related community services.
+              </p>
+              <ul>
+                <li>Residents can submit reports and track their progress.</li>
+                <li>Staff can review and process resident reports.</li>
+                <li>
+                  The Barangay Captain can approve staff accounts and monitor
+                  reports.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>Supabase</span><span>Vercel</span>
+              </div>
+              <p class="project-status">Status: Deployed</p>
+            </article>
+            <article class="panel project-card">
+              <div class="project-number">02 / ACADEMIC PROPOSAL</div>
+              <h3>Hospital Appointment Scheduling System</h3>
+              <p>
+                A proposed system for hospitals in Butuan City that aims to help
+                patients check doctor availability and schedule appointments
+                without visiting the hospital in person.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>PostgreSQL</span>
+              </div>
+              <p class="project-status">
+                Status: Proposal and documentation stage
+              </p>
+            </article>
+          </div>
+          <p class="small-note">
+            Project descriptions reflect the current information provided. Add
+            repository links or screenshots when they are ready.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="goals">
+        <div class="container goals-layout">
+          <div>
+            <p class="eyebrow">LOOKING AHEAD</p>
+            <h2>My <span>Career Goals</span></h2>
+          </div>
+          <div class="panel">
+            <p>
+              My goal is to work with a professional IT team where I can gain
+              industry experience, improve my technical skills, and learn from
+              experienced professionals. In the future, I aspire to build my own
+              startup with a team of passionate and talented individuals,
+              creating technology solutions that can make a positive impact.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Get in <span>Touch</span></h2>
+            <p class="section-intro">
+              Feel free to reach out for collaboration, opportunities, or a
+              conversation about technology.
+            </p>
+          </div>
+          <div class="panel contact-card">
+            <a href="mailto:jasperyaun30@gmail.com"
+              ><span>Email</span><strong>jasperyaun30@gmail.com</strong></a
+            >
+            <a
+              href="https://github.com/chawichoco"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span>GitHub</span><strong>github.com/chawichoco</strong></a
+            >
+            <a
+              href="https://www.facebook.com/jaspernuay"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span>Facebook</span><strong>facebook.com/jaspernuay</strong></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year"></span> Jasper Rey A. Yaun. All rights reserved.
+        </p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
